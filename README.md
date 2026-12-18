@@ -52,7 +52,7 @@ Client code lives in private repositories. These are the engagements I can descr
 
 MSc thesis at Istanbul Technical University: uncertainty-aware, explainable whole-body PET/CT lesion segmentation with a dual-channel nnU-Net.
 
-**Publication.** "Small-Lesion Detection in Whole-Body FDG PET/CT: A Lesion-Level Audit of Training and Post-Processing Trade-offs", first author, accepted at ISMSIT 2026.
+**Publication.** "Small-Lesion Detection in Whole-Body FDG PET/CT: A Lesion-Level Audit of Training and Post-Processing Trade-offs", first author, ISMSIT 2026, IEEE Xplore. [doi:10.1109/ISMSIT70758.2026.11807363](https://doi.org/10.1109/ISMSIT70758.2026.11807363)
 
 **Under review, from PEAKUP R&D.** "DocGen: A Multilingual LLM-Orchestrated Framework for Automated Technical Support Documentation", Neural Computing and Applications, submitted June 2026.
 

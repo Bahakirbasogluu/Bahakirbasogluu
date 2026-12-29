@@ -1,4 +1,4 @@
-# Baha Kırbaşoğlu -> https://itu-agentic-workshop.greenstone-88e642e0.westeurope.azurecontainerapps.io/
+# Baha Kırbaşoğlu
 
 AI Engineer at [PEAKUP](https://peakup.org), Türkiye's first and only Microsoft Frontier Partner, and MSc candidate in Computer Engineering at Istanbul Technical University.
 

@@ -86,6 +86,7 @@ The older repositories on this profile are coursework from my undergraduate year
 
 - MSc Computer Engineering, Istanbul Technical University (2025 to January 2027, expected)
 - BSc Artificial Intelligence Engineering, Hacettepe University (2019 to 2024)
+- [Frontier Transformation Engineer](https://www.credly.com/badges/56be0e3f-e652-4682-aea2-e70057b5e70a/public_url), Microsoft badge (December 2026)
 - Microsoft Certified: Agentic AI Business Solutions Architect Expert (December 2026)
 - Microsoft Certified: Azure AI Apps and Agents Developer Associate (December 2026)
 - GitHub Copilot certification (December 2026)
